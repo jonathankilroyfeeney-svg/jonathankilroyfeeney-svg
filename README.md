@@ -6,8 +6,8 @@ Studying Law & Accounting at Maynooth University. Based in Dublin.
 ## 🚀 Projects
 - **[Quidkeep](https://quidkeep.com)** (pre-launch): subscription tracker with a mobile app and a Chrome extension. React Native (Expo), Supabase, Claude API. → [Showcase](https://github.com/jonathankilroyfeeney-svg/quidkeep-showcase)
 - **[SA Detailing](https://sadetailing.ie)** (live): website for a car detailing business (client work).
-- **Rekall** (in development)
-- **Ceist** (passion project)
+- **Rekall** (in development): app to simplify the process of callouts, on site jobs and followups for fire extinguisher servicing companies, and to be eventually developed into a platform for all tradespeople. 
+- **Ceist** (passion project): collegiate level study app with a load of really useful features soon to be revealed, currently under testing with real feedback from college students.
 
 ## 🧰 Stack
 **Apps & web:** TypeScript · JavaScript · React Native / Expo · Chrome Extensions · Vite · HTML/CSS · Node.js
