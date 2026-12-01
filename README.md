@@ -6,9 +6,17 @@ Studying Law & Accounting at Maynooth University. Based in Dublin.
 ## 🚀 Projects
 - **[Quidkeep](https://quidkeep.com)** (pre-launch): subscription tracker with a mobile app and a Chrome extension. React Native (Expo), Supabase, Claude API. → [Showcase](https://github.com/jonathankilroyfeeney-svg/quidkeep-showcase)
 - **[SA Detailing](https://sadetailing.ie)** (live): website for a car detailing business (client work).
+- **Rekall** (in development)
+- **Ceist** (passion project)
 
 ## 🧰 Stack
-TypeScript · JavaScript · React Native / Expo · Supabase (Postgres, RLS, Edge Functions) · Claude API · Chrome Extensions · HTML/CSS · Node.js
+**Apps & web:** TypeScript · JavaScript · React Native / Expo · Chrome Extensions · Vite · HTML/CSS · Node.js
+
+**Backend & AI:** Supabase (Postgres, RLS, Edge Functions) · Claude API
+
+**In-app purchases:** RevenueCat
+
+**Tools:** Git / GitHub · GitHub Actions · CodeRabbit · EAS Build · Netlify
 
 ## 📫 Contact
 [support@quidkeep.com](mailto:support@quidkeep.com) · [quidkeep.com](https://quidkeep.com)
