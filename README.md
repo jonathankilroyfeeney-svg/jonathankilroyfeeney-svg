@@ -1,4 +1,4 @@
-# Hi, I'm Jonathan 👋
+# Hi, I'm Jonathan 
 
 I build products solo: mobile apps, browser extensions, AI integrations and websites for real businesses.
 Studying Law & Accounting at Maynooth University. Based in Dublin.
