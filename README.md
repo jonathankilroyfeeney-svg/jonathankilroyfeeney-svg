@@ -18,5 +18,8 @@ Studying Law & Accounting at Maynooth University. Based in Dublin.
 
 **Tools:** Git / GitHub · GitHub Actions · CodeRabbit · EAS Build · Netlify
 
+## 🔧 Open source
+- **[supabase-claude-proxy](https://github.com/jonathankilroyfeeney-svg/supabase-claude-proxy)**: a Supabase Edge Function template that calls Claude with per-user rate limits and daily token caps.
+
 ## 📫 Contact
 [support@quidkeep.com](mailto:support@quidkeep.com) · [quidkeep.com](https://quidkeep.com)
