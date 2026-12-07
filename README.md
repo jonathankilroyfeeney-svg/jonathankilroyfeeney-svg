@@ -6,7 +6,7 @@ Studying Law & Accounting at Maynooth University. Based in Dublin.
 ## 🚀 Projects
 - **[Quidkeep](https://quidkeep.com)** (pre-launch): subscription tracker with a mobile app and a Chrome extension. React Native (Expo), Supabase, Claude API. → [Showcase](https://github.com/jonathankilroyfeeney-svg/quidkeep-showcase)
 - **[SA Detailing](https://sadetailing.ie)** (live): website for a car detailing business (client work).
-- **[Rekall](https://rekall.ie)** (in development): app to simplify the process of callouts, on site jobs and followups for fire extinguisher servicing companies, and to be eventually developed into a platform for all tradespeople. 
+- **[Rekall](https://rekall.ie)** (beta): an app that brings call-outs, on-site jobs and follow-ups together for fire extinguisher servicing companies, built to grow into a platform for every trade. Now in beta with real servicing firms, with more joining soon. [Visit rekall.ie →](https://rekall.ie)
 - **Ceist** (passion project): collegiate level study app with a load of really useful features soon to be revealed, currently under testing with real feedback from college students.
 
 ## 🧰 Stack
@@ -20,6 +20,7 @@ Studying Law & Accounting at Maynooth University. Based in Dublin.
 
 ## 🔧 Open source
 - **[supabase-claude-proxy](https://github.com/jonathankilroyfeeney-svg/supabase-claude-proxy)**: a Supabase Edge Function template that calls Claude with per-user rate limits and daily token caps.
+- **[ship-safely](https://github.com/jonathankilroyfeeney-svg/ship-safely)**: a Claude Code skill for releasing updates without breaking the live app. Every change gets its own pull request and automated checks, then a tested staging copy, before a full or gradual (canary) production release that can be rolled back.
 
 ## 📫 Contact
 [support@quidkeep.com](mailto:support@quidkeep.com) · [quidkeep.com](https://quidkeep.com)
