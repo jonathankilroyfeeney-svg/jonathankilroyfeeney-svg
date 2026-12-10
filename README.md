@@ -21,6 +21,7 @@ Studying Law & Accounting at Maynooth University. Based in Dublin.
 ## 🔧 Open source
 - **[supabase-claude-proxy](https://github.com/jonathankilroyfeeney-svg/supabase-claude-proxy)**: a Supabase Edge Function template that calls Claude with per-user rate limits and daily token caps.
 - **[ship-safely](https://github.com/jonathankilroyfeeney-svg/ship-safely)**: a Claude Code skill for releasing updates without breaking the live app. Every change gets its own pull request and automated checks, then a tested staging copy, before a full or gradual (canary) production release that can be rolled back.
+- **[deal-terms-extractor](https://github.com/jonathankilroyfeeney-svg/deal-terms-extractor)** (built for my law studies): a Python tool that reads public biotech and pharma merger agreements from SEC EDGAR and pulls out the key deal terms, such as price, termination fees, MAE carve-outs and outside dates. Every value comes with the quote it was taken from, and the results are scored against a hand-checked answer set. A research tool, not legal advice.
 
 ## 📫 Contact
 [support@quidkeep.com](mailto:support@quidkeep.com) · [quidkeep.com](https://quidkeep.com)
